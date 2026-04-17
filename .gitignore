@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.pyo
+
+# База данных (генерируется при запуске)
+sizo.db
+sizo.db-shm
+sizo.db-wal
+identifier.sqlite
+
+# IDE
+.idea/
+.vscode/
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# macOS
+.DS_Store
